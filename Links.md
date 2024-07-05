@@ -22,7 +22,7 @@
 
 ### Weather
 
-[Vancouver](https://weather.gc.ca/city/pages/bc-74_metric_e.html)
+[Vancouver](https://www.theweathernetwork.com/ca/weather/british-columbia/vancouver)
 
 ### AI
 
