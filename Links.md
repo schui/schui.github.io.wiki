@@ -24,10 +24,6 @@
 
 [Vancouver](https://www.theweathernetwork.com/ca/weather/british-columbia/vancouver)
 
-### AI
-
-[ChatGPT](https://chat.openai.com/) [Bing Copilot](https://www.bing.com/chat) [Google Gemini](https://gemini.google.com/app)
-
 ### Other Calculators
 
 [Square footage converter](https://www.unitconverters.net/area/square-meter-to-square-feet.htm)  
