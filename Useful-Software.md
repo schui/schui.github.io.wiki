@@ -1,0 +1,1 @@
+* [Macro-Deck](https://macrodeck.org/) - Free alternative to the Stream Deck
