@@ -19,7 +19,7 @@ The following useful free software are well known on the Internet/social media
 * [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
 * [MusicBee](https://getmusicbee.com/) - Great music manager and player
 * [IrfanView](https://www.irfanview.com/) - Fast image viewer
-* [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF and eBook reader
+* [SumatraPDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF and eBook reader
 * [MPC-HC](https://github.com/clsid2/mpc-hc/) - Fast video player
 * [Notepad++](https://notepad-plus-plus.org/) - Fast text editor
 
