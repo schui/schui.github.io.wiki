@@ -1,5 +1,5 @@
 # Windows
-The following free software are not as well known on the Internet/social media
+The following useful free software are not as well-known on the Internet/social media
 * [Macro-Deck](https://macrodeck.org/) - Free alternative to the Stream Deck
 * [RD-Tabs](https://www.avianwaves.com/Software/Tools/RD-Tabs) - RDP client with tabs
 * [Open-Shell](https://open-shell.github.io/Open-Shell-Menu/) - Classic style Start menu
@@ -9,7 +9,8 @@ The following free software are not as well known on the Internet/social media
 * [Advanced IP Scanner](https://www.advanced-ip-scanner.com/) - Find your devices/services on your LAN
 * [Listary](https://www.listary.com/) - Find what you need on your computer
 
-The following free software are well known on the Internet/social media
+The following useful free software are well known on the Internet/social media
+* [7-Zip](https://7-zip.org/) - File archiver
 * [UniGetUI](https://www.marticliment.com/unigetui/) - GUI for Package managers for Windows
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
 * [Bulk Rename Utility](https://www.bulkrenameutility.co.uk/) - Efficiently rename multiple files
