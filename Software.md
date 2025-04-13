@@ -13,6 +13,7 @@ The following free software are well known on the Internet/social media
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
 * [Greenshot](https://getgreenshot.org/) - Light-weight screenshot software tool
 * [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
+* [MusicBee](https://getmusicbee.com/) - Great music manager and player
 * [IrfanView](https://www.irfanview.com/) - Fast image viewer
 * [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF reader
 * [MPC-HC](https://github.com/clsid2/mpc-hc/) - Fast video player
