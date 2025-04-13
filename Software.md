@@ -30,7 +30,7 @@ The following free software are useful to the right person with the right use ca
 * [Anti-Twin](https://antitwin.org/en/) - Find duplicated files
 * [RetroBar](https://github.com/dremin/RetroBar) - Classical style taskbars
 
-Others free software
+Other free software
 * [NirSoft](https://www.nirsoft.net/) - This site has many utilities
 * [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) - This suite has many useful tools
 
