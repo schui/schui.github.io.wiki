@@ -6,6 +6,10 @@ The following software are not as well known on the Internet/social media
 * [mTAIL](http://mtail.com/) - View the last few lines of a log file
 * [Classic Sticky Notes](https://win7games.com/#sticky) - Sticky Notes from Windows 7/8
 * [Agent Ransack](https://www.mythicsoft.com/agentransack/) - Find files based on file name and containing text
+* [Advanced IP Scanner](https://www.advanced-ip-scanner.com/) - Find your devices/services on your LAN
+* [Listary](https://www.listary.com/) - Find what you need on your computer
 
 The following software are well known on the Internet/social media
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
+* [IrfanView](https://www.irfanview.com/) - Fast image viewer
+* [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF reader
