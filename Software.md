@@ -12,6 +12,7 @@ The following free software are not as well known on the Internet/social media
 The following free software are well known on the Internet/social media
 * [UniGetUI](https://www.marticliment.com/unigetui/) - GUI for Package managers for Windows
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
+* [Bulk Rename Utility](https://www.bulkrenameutility.co.uk/) - Efficiently rename multiple files
 * [Greenshot](https://getgreenshot.org/) - Light-weight screenshot software tool
 * [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
 * [MusicBee](https://getmusicbee.com/) - Great music manager and player
