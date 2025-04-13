@@ -11,5 +11,8 @@ The following software are not as well known on the Internet/social media
 
 The following software are well known on the Internet/social media
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
+* [Greenshot](https://getgreenshot.org/) - Light-weight screenshot software tool
+* [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
 * [IrfanView](https://www.irfanview.com/) - Fast image viewer
 * [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF reader
+* [mpc-hc](https://github.com/clsid2/mpc-hc/) - Fast video player
