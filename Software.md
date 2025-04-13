@@ -8,6 +8,7 @@ The following useful free software are not as well-known on the Internet/social 
 * [Agent Ransack](https://www.mythicsoft.com/agentransack/) - Find files based on file name and containing text
 * [Advanced IP Scanner](https://www.advanced-ip-scanner.com/) - Find your devices/services on your LAN
 * [Listary](https://www.listary.com/) - Find what you need on your computer
+* [ColorPic](https://www.softpedia.com/get/PORTABLE-SOFTWARE/Multimedia/Graphics/Windows-Portable-Applications-Portable-ColorPic.shtml) - Free on screen color picker
 
 The following useful free software are well known on the Internet/social media
 * [7-Zip](https://7-zip.org/) - File archiver
@@ -21,3 +22,14 @@ The following useful free software are well known on the Internet/social media
 * [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF reader
 * [MPC-HC](https://github.com/clsid2/mpc-hc/) - Fast video player
 * [Notepad++](https://notepad-plus-plus.org/) - Fast text editor
+
+The following free software are useful to the right person with the right use case
+* [WindowGrid](http://windowgrid.net/)
+* [TreeSheets](https://strlen.com/treesheets/)
+* [ShellExView](https://www.nirsoft.net/utils/shexview.html) - Edit shell extensions on your computer. 
+* [Anti-Twin](https://antitwin.org/en/) - Find duplicated files
+
+Others
+* [NirSoft](https://www.nirsoft.net/) - This site has many utilities
+* [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) - This suite has many useful tools
+
