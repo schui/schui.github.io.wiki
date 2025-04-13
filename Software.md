@@ -10,6 +10,7 @@ The following free software are not as well known on the Internet/social media
 * [Listary](https://www.listary.com/) - Find what you need on your computer
 
 The following free software are well known on the Internet/social media
+* [UniGetUI](https://www.marticliment.com/unigetui/) - GUI for Package managers for Windows
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
 * [Greenshot](https://getgreenshot.org/) - Light-weight screenshot software tool
 * [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
