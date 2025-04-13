@@ -16,3 +16,4 @@ The following free software are well known on the Internet/social media
 * [IrfanView](https://www.irfanview.com/) - Fast image viewer
 * [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader) - Fast PDF reader
 * [MPC-HC](https://github.com/clsid2/mpc-hc/) - Fast video player
+* [Notepad++](https://notepad-plus-plus.org/) - Fast text editor
