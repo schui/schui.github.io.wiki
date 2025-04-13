@@ -1,5 +1,5 @@
 # Windows
-The following software are not as well known on the Internet/social media
+The following free software are not as well known on the Internet/social media
 * [Macro-Deck](https://macrodeck.org/) - Free alternative to the Stream Deck
 * [RD-Tabs](https://www.avianwaves.com/Software/Tools/RD-Tabs) - RDP client with tabs
 * [Open-Shell](https://open-shell.github.io/Open-Shell-Menu/) - Classic style Start menu
@@ -9,7 +9,7 @@ The following software are not as well known on the Internet/social media
 * [Advanced IP Scanner](https://www.advanced-ip-scanner.com/) - Find your devices/services on your LAN
 * [Listary](https://www.listary.com/) - Find what you need on your computer
 
-The following software are well known on the Internet/social media
+The following free software are well known on the Internet/social media
 * [WizTree](https://www.diskanalyzer.com/) - Disk space analyzer
 * [Greenshot](https://getgreenshot.org/) - Light-weight screenshot software tool
 * [Mp3tag](https://www.mp3tag.de/en/) - Music tagging software
